@@ -51,13 +51,20 @@ namespace CalculadoraGitHubGrupo01
                     if (operacion == '2')
                     {
                         resultado = num1 - num2;
-                        Console.WriteLine("El resultado de la esta es: " + resultado);
+                        Console.WriteLine("El resultado de la resta es: " + resultado);
                     }
 
-                    Console.WriteLine();
+                    // ---- Multiplicación ----
+                    if (operacion == '3')
+                    {
+                        resultado = num1 * num2;
+                        Console.WriteLine("El resultado de la multiplicación es: " + resultado);
+                    }
 
+                    Console.WriteLine(); // línea en blanco
                 }
             }
         }
     }
 }
+
