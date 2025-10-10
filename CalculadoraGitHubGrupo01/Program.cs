@@ -45,7 +45,7 @@ namespace CalculadoraGitHubGrupo01
                     //OperacionSuma
                     if (operacion == '1')
                     {
-                        resultado = num1 - num2;
+                        resultado = num1 + num2;
                         Console.WriteLine("El resultado de la esta es: " + resultado);
                     }
                     if (operacion == '2')
