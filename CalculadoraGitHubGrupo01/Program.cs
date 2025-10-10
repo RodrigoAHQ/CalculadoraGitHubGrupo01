@@ -43,14 +43,18 @@ namespace CalculadoraGitHubGrupo01
                     Console.Write("Ingrese el segundo número: ");
                     num2 = Convert.ToInt32(Console.ReadLine());
 
-                    if (operacion == '2')
+                    if (num1 > 0)
                     {
-                        resultado = num1 - num2;
-                        Console.WriteLine("El resultado de la esta es: " + resultado);
+                        if (operacion == '2')
+                        {
+                            resultado = num1 - num2;
+                            Console.WriteLine("El resultado de la esta es: " + resultado);
+                        }
                     }
-
-                    Console.WriteLine();
-
+                    else
+                    {
+                        Console.WriteLine("El primer numero debe ser mayor a 0");
+                    }
                 }
             }
         }
