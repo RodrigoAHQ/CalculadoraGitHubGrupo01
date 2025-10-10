@@ -61,7 +61,19 @@ namespace CalculadoraGitHubGrupo01
                         Console.WriteLine("El resultado de la multiplicación es: " + resultado);
                     }
 
-                    Console.WriteLine(); // línea en blanco
+                    // ---- División ----
+                    if (operacion == '4')
+                    {
+                        if (num2 != 0) // Verificar que no se divida entre cero
+                        {
+                            double resultadoDivision = (double)num1 / num2;
+                            Console.WriteLine("El resultado de la división es: " + resultadoDivision);
+                        }
+                        else
+                        {
+                            Console.WriteLine("Error: No se puede dividir entre cero.");
+                        }
+                    }
                 }
             }
         }
