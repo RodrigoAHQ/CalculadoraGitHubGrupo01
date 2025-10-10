@@ -42,7 +42,12 @@ namespace CalculadoraGitHubGrupo01
                     num1 = Convert.ToInt32(Console.ReadLine());
                     Console.Write("Ingrese el segundo número: ");
                     num2 = Convert.ToInt32(Console.ReadLine());
-
+                    //OperacionSuma
+                    if (operacion == '1')
+                    {
+                        resultado = num1 - num2;
+                        Console.WriteLine("El resultado de la esta es: " + resultado);
+                    }
                     if (operacion == '2')
                     {
                         resultado = num1 - num2;
